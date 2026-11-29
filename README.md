@@ -7,7 +7,7 @@
 <p align="center"><strong>Hub pessoal num lugar só.</strong></p>
 
 <p align="center">
-  <img src="docs/prints/apps.jpg" alt="Hub de apps do artifact-docs" width="85%">
+  <img src="docs/github/ptbr/prints/web/apps.jpg" alt="Hub de apps do artifact-docs" width="85%">
 </p>
 
 Documentação de projetos, artefatos HTML/MD/PDF com galeria e preview, planejamentos, banco de
@@ -25,15 +25,15 @@ ideias, hub de apps e casa da marca. O que é e como funciona está no
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/prints/documentos.jpg" alt="Documentos publicados"></td>
-    <td width="50%"><img src="docs/prints/planejamentos.jpg" alt="Planejamentos"></td>
+    <td width="50%"><img src="docs/github/ptbr/prints/web/documents.jpg" alt="Documentos publicados"></td>
+    <td width="50%"><img src="docs/github/ptbr/prints/web/plans.jpg" alt="Planejamentos"></td>
   </tr>
   <tr>
     <td align="center"><sub>Documentos</sub></td>
     <td align="center"><sub>Planejamentos</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/prints/ideias.jpg" alt="Banco de ideias"></td>
+    <td width="50%"><img src="docs/github/ptbr/prints/web/ideas.jpg" alt="Banco de ideias"></td>
     <td></td>
   </tr>
   <tr>
